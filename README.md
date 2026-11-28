@@ -17,7 +17,6 @@ Automatizar operações de cadastro, consulta, atualização e exclusão de prod
 - n8n — Automação e orquestração.
 - Google Gemini 3.1 Flash Lite — Modelo de linguagem.
 - Supabase — Banco de dados.
-- PostgreSQL — Armazenamento dos registros.
 - Simple Memory — Memória conversacional.
 - Docker — Ambiente Self Hosted.
 - GitHub — Versionamento e documentação.
@@ -34,7 +33,6 @@ O workflow é composto por um Chat Trigger conectado a um AI Agent, que utiliza 
 - Exclusão de registros.
 - Identificação de produtos homônimos.
 - Confirmação antes da exclusão.
-- Gerenciamento de estoque.
 
 ## Estrutura do banco de dados
 
