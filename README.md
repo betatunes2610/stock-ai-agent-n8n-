@@ -46,7 +46,7 @@ Tabela: produtos
 | produtos | text | Nome do produto |
 | ean | numeric(13,0) | Código de barras |
 | preco | numeric(10,2) | Preço do produto |
-| estoque | int4 | Quantidade disponível |
+
 
 ## Regras de negócio
 
